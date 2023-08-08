@@ -7,7 +7,7 @@ Every creature has an entry in the main list, containing an array of spawn packa
 These spawn packages are defined in more detail in the following section...
 
 ## Spawn Packages
-The following spawn package includes some of the default values generated for the allosaurus when the mod runs for the first time.
+The following spawn package includes some of the default values generated for the allosaurus when the mod runs for the first time with Biomes O'Plenty installed.
 ```
 {
     "biomes": [
@@ -31,3 +31,4 @@ The following spawn package includes some of the default values generated for th
      "packMax": 3
 }
 ```
+This package adds allosaurus spawns to all listed biomes, with a spawn weight of 6, a minimum pack size of 1, and a maximum pack size of 3.
