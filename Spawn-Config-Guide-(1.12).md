@@ -89,3 +89,24 @@ You can add as many entries to a creature as you like, and as many biomes to one
       }
 ]
 ```
+Creatures can also have only one entry, as the default ceratosaurus demonstrates.
+```
+"ceratosaurus": [
+      {
+        "biomes": [
+          "minecraft:swampland",
+          "minecraft:mutated_swampland",
+          "minecraft:river",
+          "biomesoplenty:bog",
+          "biomesoplenty:land_of_lakes",
+          "biomesoplenty:marsh",
+          "biomesoplenty:quagmire",
+          "biomesoplenty:sacred_springs",
+          "biomesoplenty:wetland"
+        ],
+        "spawnWeight": 6,
+        "packMin": 1,
+        "packMax": 3
+      }
+]
+```
