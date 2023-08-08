@@ -28,4 +28,4 @@ The following spawn package includes some of the default values generated for th
      "spawnWeight": 6,
      "packMin": 1,
      "packMax": 3
-}```
+}`
