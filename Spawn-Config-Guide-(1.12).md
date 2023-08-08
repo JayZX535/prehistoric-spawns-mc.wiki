@@ -8,8 +8,8 @@ These spawn packages are defined in more detail in the following section...
 
 ## Spawn Packages
 The following spawn package includes some of the default values generated for the allosaurus when the mod runs for the first time.
-`{
-        "biomes": [
+```{
+    "biomes": [
           "minecraft:plains",
           "minecraft:mutated_plains",
           "minecraft:savanna",
@@ -24,8 +24,8 @@ The following spawn package includes some of the default values generated for th
           "biomesoplenty:prairie",
           "biomesoplenty:shrubland",
           "biomesoplenty:woodland"
-        ],
-        "spawnWeight": 6,
-        "packMin": 1,
-        "packMax": 3
-      }`
+     ],
+     "spawnWeight": 6,
+     "packMin": 1,
+     "packMax": 3
+}```
