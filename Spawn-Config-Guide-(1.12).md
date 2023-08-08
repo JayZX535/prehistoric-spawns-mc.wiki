@@ -7,3 +7,25 @@ Every creature has an entry in the main list, containing an array of spawn packa
 These spawn packages are defined in more detail in the following section...
 
 ## Spawn Packages
+The following spawn package includes some of the default values generated for the allosaurus when the mod runs for the first time.
+`{
+        "biomes": [
+          "minecraft:plains",
+          "minecraft:mutated_plains",
+          "minecraft:savanna",
+          "minecraft:mutated_savanna",
+          "minecraft:redwood_taiga",
+          "biomesoplenty:brushland",
+          "biomesoplenty:chaparral",
+          "biomesoplenty:grassland",
+          "biomesoplenty:grove",
+          "biomesoplenty:lush_desert",
+          "biomesoplenty:pasture",
+          "biomesoplenty:prairie",
+          "biomesoplenty:shrubland",
+          "biomesoplenty:woodland"
+        ],
+        "spawnWeight": 6,
+        "packMin": 1,
+        "packMax": 3
+      }`
