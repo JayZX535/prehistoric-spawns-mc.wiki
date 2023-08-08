@@ -31,4 +31,61 @@ The following spawn package includes some of the default values generated for th
      "packMax": 3
 }
 ```
-This package adds allosaurus spawns to all listed biomes, with a spawn weight of 6, a minimum pack size of 1, and a maximum pack size of 3.
+This package adds allosaurus spawns to all listed biomes, with a spawn weight of 6, a minimum pack size of 1, and a maximum pack size of 3.  The spawn weight, pack minimum, and pack maximum are applied to _all_ biomes in the list-- so, adding new biomes in the same format to this list will apply the same values to them as well.  If you wish to apply a different weight, pack minimum, and/or pack maximum, however, you will need to create a different spawn package.
+```
+{
+     "biomes": [
+          "minecraft:taiga",
+          "minecraft:savanna_rock",
+          "minecraft:river",
+          "biomesoplenty:lush_desert",
+          "biomesoplenty:orchard",
+          "biomesoplenty:outback"
+     ],
+     "spawnWeight": 2,
+     "packMin": 1,
+     "packMax": 2
+}
+```
+This entry is also included in the default allosaurus spawn sets.  As you can see, it contains a different set of biomes, allowing allosaurus to spawn with a weight of 2, a minimum pack size of 1, and a maximum pack size of 2.  This means that allosaurus will spawn less frequently and in smaller packs in the biomes listed here than they will in the first entry.
+
+## Creature Spawn Sets
+You can add as many entries to a creature as you like, and as many biomes to one entry as you prefer too, so long as they use proper json formatting.  The default allosaurus entry contains both of the above entries, giving it the following default creature entry.
+```
+"allosaurus": [
+      {
+        "biomes": [
+          "minecraft:plains",
+          "minecraft:mutated_plains",
+          "minecraft:savanna",
+          "minecraft:mutated_savanna",
+          "minecraft:redwood_taiga",
+          "biomesoplenty:brushland",
+          "biomesoplenty:chaparral",
+          "biomesoplenty:grassland",
+          "biomesoplenty:grove",
+          "biomesoplenty:lush_desert",
+          "biomesoplenty:pasture",
+          "biomesoplenty:prairie",
+          "biomesoplenty:shrubland",
+          "biomesoplenty:woodland"
+        ],
+        "spawnWeight": 6,
+        "packMin": 1,
+        "packMax": 3
+      },
+      {
+        "biomes": [
+          "minecraft:taiga",
+          "minecraft:savanna_rock",
+          "minecraft:river",
+          "biomesoplenty:lush_desert",
+          "biomesoplenty:orchard",
+          "biomesoplenty:outback"
+        ],
+        "spawnWeight": 2,
+        "packMin": 1,
+        "packMax": 2
+      }
+]
+```
