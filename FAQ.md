@@ -1,7 +1,10 @@
 # Frequently Asked Questions
-## Is this mod compatible with Aternos/Do you allow distribution outside of Curseforge?
-Distribution outside of Curseforge is disallowed.  In order to use this mod in a pack, you will need to download it from the official Curseforge page.  Curseforge is the _only_ legitimate place to download Prehistoric Spawns.  Any other sites claiming to host the mod are hosting an unofficial and illegal version of the mod that could contain malware or other dangerous content.
+## Where can I find the mod?
+Prehistoric spawns is available via [Curseforge](https://legacy.curseforge.com/minecraft/mc-mods/prehistoric-spawns-a-fossils-and-archeology) and Modrinth (soon!)
 
+Distribution outside of the official download links is not allowed.  In order to use this mod in a pack, you will need to download it from the official Curseforge or Modrinth pages.  Curseforge and Modrinth are the _only_ legitimate places to download Prehistoric Spawns.  Any other sites claiming to host the mod are hosting an unofficial and illegal version of the mod that could contain malware or other dangerous content.
+
+## Is this mod compatible with Aternos?
 At this time Aternos does not appear to allow mod jars to be uploaded directly, therefore it is not compatible with Prehistoric Spawns.  This is something that must be changed on Aternos's end, not mine.
 
 ## Why aren't the dinosaurs spawning?
