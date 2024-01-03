@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 ## Where can I find the mod?
-Prehistoric spawns is available via [Curseforge](https://legacy.curseforge.com/minecraft/mc-mods/prehistoric-spawns-a-fossils-and-archeology) and Modrinth (soon!)
+Prehistoric spawns is available via [Curseforge](https://www.curseforge.com/minecraft/mc-mods/prehistoric-spawns-a-fossils-and-archeology) and [Modrinth](https://modrinth.com/mod/prehistoric-spawns).
 
 Distribution outside of the official download links is not allowed.  In order to use this mod in a pack, you will need to download it from the official Curseforge or Modrinth pages.  Curseforge and Modrinth are the _only_ legitimate places to download Prehistoric Spawns.  Any other sites claiming to host the mod are hosting an unofficial and illegal version of the mod that could contain malware or other dangerous content.
 
