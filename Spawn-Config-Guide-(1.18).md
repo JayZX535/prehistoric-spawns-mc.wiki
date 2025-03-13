@@ -1,0 +1,3 @@
+As of 3.0, Prehistoric Spawns now uses the CorviCraft Spawn Utility spawn system.  You can find more information on how it works on the [CorviCraft wiki](https://github.com/JayZX535/corvicraft-spawn-utility/wiki/Basic-Spawn-Configuration-Features).
+
+Prehistoric Spawns _does_ make use of rarity modifiers, as outlined [here](https://github.com/JayZX535/corvicraft-spawn-utility/wiki/Rarity-Modifiers).  While all rarity modifiers are enabled, due to the fact that creature spawns almost always only occur at world gen, it is highly recommended you only use the base rarity value for spawn management.
